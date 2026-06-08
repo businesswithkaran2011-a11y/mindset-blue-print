@@ -1,0 +1,6 @@
+{
+  "name": "Mindset Blueprint: AI Growth Assistant Pro",
+  "description": "Premium AI-powered growth assistant that transforms YouTube content into comprehensive psychological frameworks and mindset shift reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
